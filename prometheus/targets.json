@@ -1,0 +1,9 @@
+[
+  {
+    "targets": [ "122.186.86.102:9100" ],
+    "labels": {
+      "env": "prometheus-demo",
+      "job": "node-exporter"
+    }
+  }
+]
